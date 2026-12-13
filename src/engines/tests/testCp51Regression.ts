@@ -428,13 +428,10 @@ console.log('===================================================================
 }
 
 // ----------------------------------------------------------------------------
-// 13. Absence of Node 'fs' in browser persistence stub & client production bundle
+// 13. Absence of Node 'fs' in Stand browser adapter & client production bundle
 // ----------------------------------------------------------------------------
 {
-  const browserStubPath = path.resolve(
-    process.cwd(),
-    'src/kernel/research/researchFindingPersistence.browser.ts'
-  );
+  const browserStubPath = path.resolve(process.cwd(), 'src/components/research/researchFindingBrowserAdapter.ts');
   const stubContent = fs.readFileSync(browserStubPath, 'utf-8');
   assert.ok(
     !/from\s+['"](node:)?fs(\/promises)?['"]|import\s*\(\s*['"](node:)?fs(\/promises)?['"]\s*\)|require\s*\(\s*['"](node:)?fs(\/promises)?['"]\s*\)/.test(

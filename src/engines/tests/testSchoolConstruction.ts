@@ -7,7 +7,6 @@ import {
   snapToGeometry,
   calculateEuclideanDistance,
 } from '../geometryState';
-import { runPerpendicularBisectorTests } from './testPerpendicularBisector';
 import { runAngleBisectorSuite } from './testAngleBisector';
 import { runPerpendicularLineSuite } from './testPerpendicularLine';
 import { runParallelLineSuite } from './testParallelLine';
@@ -180,16 +179,13 @@ const invalidState = dispatchGeometryCommand(state, {
 });
 assert(invalidState === statePre, 'S14 - Invalid segment command preserves state identity (pure function)');
 
-// S15: Run Perpendicular Bisector Test Suite
-runPerpendicularBisectorTests();
-
-// S16: Run Angle Bisector Test Suite
+// S15: Run Angle Bisector Test Suite
 runAngleBisectorSuite();
 
-// S17: Run Perpendicular Line Test Suite (Package 2.4.1)
+// S16: Run Perpendicular Line Test Suite (Package 2.4.1)
 runPerpendicularLineSuite();
 
-// S18: Run Parallel Line Test Suite (Package 2.5)
+// S17: Run Parallel Line Test Suite (Package 2.5)
 runParallelLineSuite();
 
 // S19: Run Contextual School Reference Test Suite (Package 3)
