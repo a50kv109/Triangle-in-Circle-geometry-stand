@@ -9,7 +9,6 @@ export default defineConfig(() => {
     resolve: {
       alias: [
         { find: '@', replacement: path.resolve(__dirname, '.') },
-        { find: 'ai-geometry-skill/contracts', replacement: path.resolve(__dirname, 'src/contracts/index.ts') },
       ],
     },
     server: {

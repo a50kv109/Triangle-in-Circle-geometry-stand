@@ -18,12 +18,25 @@
     "paths": {
       "@/*": [
         "./*"
-      ],
-      "ai-geometry-skill/contracts": [
-        "./src/contracts/index.ts"
       ]
     },
     "allowImportingTsExtensions": true,
     "noEmit": true
-  }
+  },
+  "include": [
+    "src/main.tsx",
+    "src/App.tsx",
+    "src/**/*.ts",
+    "src/**/*.tsx"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "src/kernel/**",
+    "src/headless/**",
+    "src/environment/**",
+    "src/tools/**",
+    "src/engines/giem/**",
+    "src/contracts/**"
+  ]
 }
